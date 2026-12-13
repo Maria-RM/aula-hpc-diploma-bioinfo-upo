@@ -1,0 +1,19 @@
+El nombre del script ejecutado:   01-cola.sbatch
+
+El comando utilizado para enviarlo a la cola: sbatch 01-cola.sbatch
+
+El identificador del trabajo:  Identificadores 1 y 2.
+
+La salida obtenida al consultar el estado del trabajo:
+JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+No aparecia ningún trabajo en la cola de ejecución.
+
+Contenido de los ficheros de salida:
+de cola-1.out:Trabajo 1 en codespaces-580b05
+              2026-12-13T18:17:08+00:00
+              2026-12-13T18:19:08+00:00
+
+de cola-2.out:Trabajo 2 en codespaces-580b05
+              2026-12-13T18:19:09+00:00
+               2026-12-13T18:21:09+00:00
+
